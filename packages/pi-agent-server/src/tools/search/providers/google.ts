@@ -8,7 +8,7 @@
 
 import type { WebSearchProvider, WebSearchResult } from '../types.ts';
 
-const GROUNDING_MODEL = 'gemini-2.5-flash';
+const GROUNDING_MODEL = 'gemini-3.5-flash-lite';
 const API_BASE = 'https://generativelanguage.googleapis.com/v1beta/models';
 
 interface GroundingChunk {
